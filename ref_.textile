@@ -1,0 +1,2 @@
+<h2>Передача по ссылке</h2>
+<pre><code>object FOO(ref object a) {...}</code></pre>
