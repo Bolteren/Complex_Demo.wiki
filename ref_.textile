@@ -1,2 +1,5 @@
 <h2>Передача по ссылке</h2>
 <pre><code>object FOO(ref object a) {...}</code></pre>
+
+<h2>Параметрический полиморфизм</h2>
+<pre><code>static <T> FOO(T a){...}</code></pre>
