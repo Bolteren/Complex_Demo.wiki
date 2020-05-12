@@ -1,0 +1,19 @@
+<h2>Расширение класса string</h2>
+<pre><code>static class StringExtention 
+{
+    public static bool IsPalindrom(this string text)
+    {
+        return check(0, text.Length-1);
+
+        bool check(int lo, int hi)
+        {
+            if(lo >= hi) return true;
+            if(text[lo] != text[hi]) return false;
+            return check(++lo, --hi);
+        }
+    }
+}
+</code></pre>
+<h4>Обращение</h4> 
+<pre><code>string text = "AABBAA";
+Console.WriteLine(text.IsPalindrom());</code></pre>
