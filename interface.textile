@@ -12,3 +12,10 @@ class Foo : ISample
     {
          Console.WriteLine("Dsdjl");
     }</code></pre>
+<h3> Переопределение метода</h3>
+<pre><code>class Foo2 : Foo
+{
+    public override void SampleMethod()
+    {
+        Console.WriteLine("asd");
+    }</code></pre>
