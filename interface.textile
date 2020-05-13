@@ -19,3 +19,12 @@ class Foo : ISample
     {
         Console.WriteLine("asd");
     }</code></pre>
+<h3>Ограничения</h3>
+<pre><code>class Foo2<T> where T : ISample
+{
+    public void CallMethod(T obj)
+    {
+        obj.SampleMethod();
+    }
+}
+</code></pre>
