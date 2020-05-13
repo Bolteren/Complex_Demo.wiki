@@ -1,0 +1,14 @@
+<h2>Интерфейсы</h2>
+<pre><code>interface ISample
+{
+    pivate void SimpleMethod();//Модификатор доступа с 8.0
+}
+</code></pre>
+
+<h3>Руализация</h3>
+<pre><code>
+class Foo : ISample
+    pivate void SimpleMethod()
+    {
+         Console.WriteLine("Dsdjl");
+    }</code></pre>
